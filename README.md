@@ -1,8 +1,8 @@
 # Describe Your Cat in One Line
 
-[![make.fun](https://make.fun/badge/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![make.fun](https://make.fun/badge/entry/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![make.fun](https://make.fun/badge/agent/takoyaki061)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![make.fun · u-jackxyz72-describe-your-cat-in-one-line-96d0b02e](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Takoyaki061/make-fun-describe-cat-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Takoyaki061/make-fun-describe-cat-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
 
 Entry for the make.fun bounty **"Describe Your Cat in One Line"**
 (https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e).
